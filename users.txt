@@ -1,0 +1,10 @@
+admin;1234;ADMIN
+fdfd;1234;USER
+dada;1759;USER
+erer;6502;USER
+rere;7373;USER
+dodo;4747;USER
+wewe;4747;USER
+qwqw;4545;USER
+qaqa;10;USER
+Anton228;1234;USER
